@@ -75,5 +75,5 @@ Built in Looker Studio, the dashboard includes:
 
 Olist's business is currently a high-volume, low-retention model. The data shows the company is highly effective at completing transactions (low cancellation rate, strong on-time delivery, solid review scores) but is not converting first-time buyers into repeat customers. The single biggest opportunity uncovered in this analysis is a focused, time-sensitive retention campaign aimed at the narrow first-month window where nearly all repeat-purchase behavior happens.
 
-Author:Pappala Anitha
+Author:Mittireedy Anusha
 
